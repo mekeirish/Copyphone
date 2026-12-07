@@ -1,0 +1,11 @@
+{
+  "name": "Copyphone",
+  "onefile": true,
+  "windowed": true,
+  "icon": true,
+  "files": [],
+  "hidden": "pyperclipwinreg",
+  "extra": "",
+  "bexePage": false,
+  "stamp": 1796628420813
+}
